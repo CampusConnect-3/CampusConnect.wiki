@@ -15,3 +15,7 @@ Include building name/number and room number on location of request ticket.
 Colors we are thinking about
 #002952
 #001f3d
+
+01/24/2026
+
+Have used canva to create example pages of the front end of the website. Working on updating UML and database design to handle queuing the requests.
