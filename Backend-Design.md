@@ -1,4 +1,5 @@
 01/26/2026
 
 Have created a UML for the backend portion.
-<img width="774" height="750" alt="CS392012126 drawio" src="https://github.com/user-attachments/assets/31f9ed3f-dbb6-4f09-8b39-c5b0a60f544e" />
+
+<img width="774" height="805" alt="FinalCS392Diagram" src="https://github.com/user-attachments/assets/36abfdc7-37d1-4b26-9978-3568a9bb31d5" />
