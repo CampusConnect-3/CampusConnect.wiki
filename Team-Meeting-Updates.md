@@ -19,3 +19,7 @@ Colors we are thinking about
 01/24/2026
 
 Have used canva to create example pages of the front end of the website. Working on updating UML and database design to handle queuing the requests.
+
+1/26/2026
+
+Finished edits to the canva front end layout of the pages and the backend UML diagram. Need to upload our contribution paragraphs.
